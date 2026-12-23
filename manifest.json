@@ -1,0 +1,1 @@
+{"name": "ノクチル喫煙記録ノート", "short_name": "記録ノート", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#f2edf8", "theme_color": "#51416f", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "noctil-icon.png", "sizes": "512x512", "type": "image/png"}]}
